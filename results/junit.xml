@@ -1,0 +1,14 @@
+<testsuites id="" name="" tests="4" failures="0" skipped="0" errors="0" time="8.912245">
+<testsuite name="Test1.spec.ts" timestamp="2026-12-15T05:35:17.433Z" hostname="chromium" tests="2" failures="0" skipped="0" time="13.56" errors="0">
+<testcase name="E2E - Sort and add to cart › E2E03 - sort low to high, add lowest priced product, checkout, logout @smoke" classname="Test1.spec.ts" time="6.673">
+</testcase>
+<testcase name="E2E - Sort and add to cart › E2E04 - sort high to low, add highest priced product, checkout, logout @smoke" classname="Test1.spec.ts" time="6.887">
+</testcase>
+</testsuite>
+<testsuite name="Test2.spec.ts" timestamp="2026-12-15T05:35:17.433Z" hostname="chromium" tests="2" failures="0" skipped="0" time="12.292" errors="0">
+<testcase name="E2E - Add to cart › E2E01 - add a single product, checkout, logout @regression" classname="Test2.spec.ts" time="6.122">
+</testcase>
+<testcase name="E2E - Add to cart › E2E02 - add multiple products, checkout, logout @regression" classname="Test2.spec.ts" time="6.17">
+</testcase>
+</testsuite>
+</testsuites>

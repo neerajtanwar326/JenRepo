@@ -1,0 +1,5 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","6170","E2E02 - add multiple products, checkout, logout @regression","chromium","2026-12-15","passed","2026-12-15","E2E - Add to cart","Test2.spec.ts","",""
+"","6673","E2E03 - sort low to high, add lowest priced product, checkout, logout @smoke","chromium","2026-12-15","passed","2026-12-15","E2E - Sort and add to cart","Test1.spec.ts","",""
+"","6122","E2E01 - add a single product, checkout, logout @regression","chromium","2026-12-15","passed","2026-12-15","E2E - Add to cart","Test2.spec.ts","",""
+"","6887","E2E04 - sort high to low, add highest priced product, checkout, logout @smoke","chromium","2026-12-15","passed","2026-12-15","E2E - Sort and add to cart","Test1.spec.ts","",""
